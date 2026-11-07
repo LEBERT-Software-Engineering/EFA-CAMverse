@@ -19,7 +19,7 @@
 
 <p align="center"><b>9</b> formats, native &nbsp;·&nbsp; <b>1</b> tool, on-premise &nbsp;·&nbsp; <b>100 %</b> local &amp; secure</p>
 
-> **New in 3.7:** DXF export for depaneling, design and documentation – from all 9 formats → [read more](#dxf-gencad)
+> **New in 4.0:** import and export notes for all nine formats, considerably less memory, an even more complete GenCAD export for EFA SmartSuite and DXF export with your layer selection → [read more](CHANGELOG.md)
 >
 > **New:** series “EFA CAMverse compact” – one feature every Tuesday, short and practical, with video (in German) → [see the series](#praxis)
 

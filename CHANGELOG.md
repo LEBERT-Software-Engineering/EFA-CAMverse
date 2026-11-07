@@ -6,6 +6,79 @@ version shown in *Help → About* (the product is marketed as "EFA CAMverse 2026
 
 Alle wesentlichen Änderungen an **EFA CAMverse** werden hier festgehalten – je Eintrag auf Englisch und Deutsch.
 
+## [4.0.0]
+
+### English
+
+- **New: import and export notes for all nine formats:** after opening a file, EFA CAMverse shows at a glance what
+  is unusual or incomplete in the data – and after a GenCAD or DXF export, what the target format cannot represent.
+- **Considerably less memory:** large ODB++, IPC-2581, KiCad, EAGLE and PADS boards load and display with on average
+  more than 40 % less working memory; highlighting nets needs about 30 % less.
+- **Faster layer view:** the layer view starts at a resolution that suits your screen and responds noticeably faster;
+  when zooming in calls for more sharpness, one click raises the resolution. On opening, the overview fills the whole
+  area.
+- **Closed solder mask:** the layer view now also shows the solder mask of KiCad, EAGLE, ODB++, IPC-2581 and GenCAD
+  boards as a closed surface with its openings. For KiCad boards this includes the mask clearances, and print and
+  image export also show large-area mask openings.
+- **GenCAD export for EFA SmartSuite even more complete:** copper areas with their clearances, solder mask and paste
+  layers, the silkscreen with texts and graphics as in the design, through-hole pads on every layer, custom-shaped
+  pads true to the original, part numbers and values from the bill of materials. The option to remove all text
+  elements from the silkscreen layers now works for every format.
+- **DXF export with your layer selection:** the layers you show in the layer view go into the DXF file, and the
+  selection is saved in the project – for every format. Copper areas are passed on in even more detail.
+- **Gerber without X3 + coordinates extended:** through-hole components now get their drill holes even without a
+  silkscreen and even more reliably with one, and silkscreen outlines are assigned to the components even more
+  precisely; alignment finds the correct position with even greater certainty, and before the assignment a dialog
+  shows how it will proceed. When assigning by hand, a rectangle now selects several pads at once.
+- **IPC-2581 extended:** flipped boards in panels, negative plane layers and every pad shape of the specification –
+  in the layer view, in 3D and in every export; net highlighting now also works in panels. The layer stackup also
+  lists the solder mask and silkscreen layers.
+- **Layer view even more detailed,** especially for ODB++, KiCad, EAGLE and PADS. KiCad vias get their own line in
+  the layer list; in Gerber data the solder mask follows the board outline. In EAGLE data, SMD pads and labels remain
+  easy to read even when zoomed out, and labels on the bottom side follow every component rotation.
+- **GenCAD files as a source:** files without their own layer definition – for example from KiCad – open with all
+  layers and with texts as in KiCad; copper areas show their thermal reliefs; for panel files the netlist is
+  available for the whole panel.
+- **Netlist even more complete,** also for PADS data; in GenCAD data the net highlighting shows every pad of a pin.
+- Many more detail improvements and fixes.
+
+### Deutsch
+
+- **Neu: Import- und Export-Hinweise für alle neun Formate:** Nach dem Öffnen zeigt EFA CAMverse auf einen Blick, was
+  an den Daten ungewöhnlich oder unvollständig ist – und nach dem GenCAD- oder DXF-Export, was das Zielformat nicht
+  abbilden kann.
+- **Deutlich weniger Arbeitsspeicher:** Große Platinen aus ODB++, IPC-2581, KiCad, EAGLE und PADS laden und
+  erscheinen im Mittel mit über 40 % weniger Arbeitsspeicher; das Hervorheben von Netzen braucht rund 30 % weniger.
+- **Schnellere Lagenansicht:** Die Lagenansicht startet in einer zum Bildschirm passenden Auflösung und reagiert
+  dadurch spürbar schneller; wird beim Hineinzoomen mehr Schärfe nötig, erhöht ein Klick die Auflösung. Beim Öffnen
+  füllt die Gesamtansicht die volle Fläche.
+- **Lötstoppmaske deckend:** Die Lagenansicht zeigt die Lötstoppmaske jetzt auch bei KiCad, EAGLE, ODB++, IPC-2581 und
+  GenCAD als geschlossene Fläche mit ihren Öffnungen. Bei KiCad-Platinen gehören die Masken-Zugaben dazu, und Druck
+  und Bild-Export zeigen auch flächige Masken-Öffnungen.
+- **GenCAD-Export für EFA SmartSuite noch vollständiger:** Kupferflächen mit ihren Freistellungen, Lötstopp- und
+  Pastenlagen, der Bestückungsdruck mit Beschriftung und Grafik wie im Entwurf, bedrahtete Pads auf allen Lagen,
+  Pads in Sonderform originalgetreu, Artikelnummern und Werte aus der Stückliste. Die Option, alle Textelemente von
+  den Silk-Lagen zu entfernen, gilt jetzt für alle Formate.
+- **DXF-Export mit Ihrer Lagenauswahl:** Die Lagen, die Sie in der Lagenansicht zeigen, gehen in die DXF-Datei, und
+  die Auswahl wird im Projekt gespeichert – für alle Formate. Kupferflächen gibt der Export noch detailgetreuer weiter.
+- **Gerber ohne X3 + Koordinaten ausgebaut:** Bedrahtete Bauteile bekommen ihre Bohrungen jetzt auch ohne
+  Bestückungsdruck und mit Bestückungsdruck noch zuverlässiger, und Bestückungsdruck-Umrisse ordnet das Programm
+  den Bauteilen noch genauer zu; die Ausrichtung findet die richtige Lage noch sicherer, und vor der Zuordnung
+  zeigt ein Dialog, wie vorgegangen wird. Beim Zuordnen von Hand wählt jetzt ein Rechteck mehrere Pads auf einmal an.
+- **IPC-2581 ausgebaut:** gewendete Einzelschaltungen im Nutzen, negative Plane-Lagen und alle Pad-Formen der
+  Spezifikation – in der Lagenansicht, in 3D und in jedem Export; die Netz-Hervorhebung wirkt jetzt auch im Nutzen.
+  Der Lagenaufbau nennt auch die Lötstopp- und Bestückungsdrucklagen.
+- **Lagenansicht noch detailgetreuer,** besonders bei ODB++, KiCad, EAGLE und PADS. KiCad-Vias haben eine eigene
+  Zeile in der Lagenliste; bei Gerber-Daten folgt der Lötstopp der Platinenkontur. Bei EAGLE-Daten bleiben SMD-Pads
+  und Beschriftungen auch bei wenig Zoom gut erkennbar, und Beschriftungen auf der Unterseite folgen jeder
+  Bauteildrehung.
+- **GenCAD-Dateien als Quelle:** Dateien ohne eigene Lagendefinition – etwa aus KiCad – öffnen mit allen Lagen und
+  mit Beschriftungen wie in KiCad; Kupferflächen zeigen ihre Wärmefallen; bei Nutzen-Dateien steht die Netzliste für
+  den ganzen Nutzen bereit.
+- **Netzliste noch vollständiger,** auch bei PADS-Daten; in GenCAD-Daten zeigt die Netz-Hervorhebung alle Pads eines
+  Anschlusses.
+- Dazu viele weitere Detailverbesserungen und Fehlerbehebungen.
+
 ## [3.7.2]
 
 ### English
@@ -194,6 +267,7 @@ Erste auf GitHub veröffentlichte Version. Highlights des aktuellen Funktionsumf
 
 Ältere Versionen wurden nicht auf GitHub geführt.
 
+[4.0.0]: https://github.com/LEBERT-Software-Engineering/EFA-CAMverse/compare/v3.7.2...v4.0.0
 [3.7.2]: https://github.com/LEBERT-Software-Engineering/EFA-CAMverse/compare/v3.7.0...v3.7.2
 [3.7.0]: https://github.com/LEBERT-Software-Engineering/EFA-CAMverse/compare/v3.6.2...v3.7.0
 [3.6.2]: https://github.com/LEBERT-Software-Engineering/EFA-CAMverse/compare/v3.5.4...v3.6.2

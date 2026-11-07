@@ -19,7 +19,7 @@
 
 <p align="center"><b>9</b> Formate nativ &nbsp;·&nbsp; <b>1</b> Werkzeug, On-Premise &nbsp;·&nbsp; <b>100 %</b> lokal &amp; sicher</p>
 
-> **Neu in 3.7:** DXF-Export für Nutzentrennen, Konstruktion und Dokumentation – aus allen 9 Formaten → [mehr dazu](#dxf-gencad)
+> **Neu in 4.0:** Import- und Export-Hinweise für alle neun Formate, deutlich weniger Arbeitsspeicher, ein noch vollständigerer GenCAD-Export für EFA SmartSuite und der DXF-Export mit Ihrer Lagenauswahl → [mehr dazu](CHANGELOG.md)
 >
 > **Neu:** Serie „EFA CAMverse kompakt“ – jeden Dienstag eine Funktion, kurz und praxisnah mit Video → [zur Serie](#praxis)
 
