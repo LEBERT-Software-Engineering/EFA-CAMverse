@@ -21,7 +21,7 @@
 
 > **New in 4.0:** import and export notes for all nine formats, considerably less memory, an even more complete GenCAD export for EFA SmartSuite and DXF export with your layer selection → [read more](CHANGELOG.md)
 >
-> **New:** series “EFA CAMverse compact” – one feature every Tuesday, short and practical, with video (in German) → [see the series](#praxis)
+> **Series “EFA CAMverse compact”** – six features, short and practical, with video (in German) → [see the series](#praxis)
 
 <br>
 
@@ -130,7 +130,7 @@ Compare the hash with `SHA256SUMS.txt` of the release.
 <br>
 
 <a id="praxis"></a>
-<p align="center"><sub><b>NEW · FROM PRACTICE</b></sub></p>
+<p align="center"><sub><b>FROM PRACTICE</b></sub></p>
 <h2 align="center">One feature every Tuesday</h2>
 
 **EFA CAMverse compact** – short and practical, on LinkedIn and with video on the website (in German). The series at a glance:
@@ -141,8 +141,8 @@ Compare the hash with `SHA256SUMS.txt` of the release.
 | 02 | [Create the assembly plan from the BOM](https://lebert.ai/en/efa-camverse-practice-02-assembly-plan-bom.html) | Tue, 6 October 2026 |
 | 03 | [Labels the way production needs them](https://lebert.ai/en/efa-camverse-practice-03-assembly-plan.html) | Tue, 13 October 2026 |
 | 04 | [Netlist and 3D view](https://lebert.ai/en/efa-camverse-practice-04-netlist-3d.html) | Tue, 20 October 2026 |
-| 05 | With the CAM file straight to the shopping list | from Tue, 27 October 2026 |
-| 06 | DXF export from every format | from Tue, 3 November 2026 |
+| 05 | [With the CAM file straight to the shopping list](https://lebert.ai/en/efa-camverse-practice-05-shopping-list.html) | Tue, 27 October 2026 |
+| 06 | [DXF export from every format](https://lebert.ai/en/efa-camverse-practice-06-dxf-export.html) | Tue, 3 November 2026 |
 
 → [The series on the website](https://efacamverse.lebert.ai/#praxis)
 
@@ -209,6 +209,8 @@ Compare the hash with `SHA256SUMS.txt` of the release.
 - **Rotate and zoom freely:** components hidden by the variant disappear live in 3D too.
 
 The optional **3D model pack** (KiCad 3D library models in VRML format, CC-BY-SA 4.0) is published as a separate [release](https://github.com/LEBERT-Software-Engineering/EFA-CAMverse/releases/tag/3dmodels-9.0.0); EFA CAMverse downloads and installs it from within the application.
+
+→ [All about the 3D view](https://lebert.ai/en/efa-camverse-pcb-3d-viewer.html)
 
 <br>
 
