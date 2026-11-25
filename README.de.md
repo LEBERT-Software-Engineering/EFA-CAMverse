@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://github.com/LEBERT-Software-Engineering/EFA-CAMverse/releases/latest"><img alt="Aktuelles Release" src="https://img.shields.io/github/v/release/LEBERT-Software-Engineering/EFA-CAMverse?label=aktuelles%20Release&color=1e5aa8"></a>
-  <a href="https://github.com/LEBERT-Software-Engineering/EFA-CAMverse/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/LEBERT-Software-Engineering/EFA-CAMverse/total?label=Downloads&color=0bb4cf"></a>
+  <a href="https://github.com/LEBERT-Software-Engineering/EFA-CAMverse/releases"><img alt="Downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Flebert.org%2Fwp-json%2Ftracking%2Fv1%2Fgithub-downloads%3Frepo%3DEFA-CAMverse&label=Downloads&color=0bb4cf"></a>
   <img alt="Windows 10 / 11, 64-bit" src="https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-555">
   <a href="https://efacamverse.lebert.ai/"><img alt="Website" src="https://img.shields.io/badge/Website-efacamverse.lebert.ai-1e5aa8"></a>
 </p>
