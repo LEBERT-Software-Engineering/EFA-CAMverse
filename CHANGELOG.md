@@ -6,6 +6,50 @@ version shown in *Help → About* (the product is marketed as "EFA CAMverse 2026
 
 Alle wesentlichen Änderungen an **EFA CAMverse** werden hier festgehalten – je Eintrag auf Englisch und Deutsch.
 
+## [4.1.0]
+
+### English
+
+- **Assembly plans by process:** CAMverse assigns every component to an assembly process such as SMD, THT or press-fit
+  and shows or prints one plan at a time; the assignment can be corrected in the component list.
+- **Drill list for incoming inspection:** for the components of an assembly plan, CAMverse exports every pin with a
+  drill hole, including diameter and tolerance, to Excel or CSV – for example to check press-fit holes.
+- **Assembly variants and part data:** coordinate files that mark unpopulated components set the assembly variant
+  right away, and assigned part data from your customer complete the component list and the list exports.
+- **Coordinate data assigned even more precisely:** the automatic assignment has been extended further and works
+  noticeably faster, assigning by hand is easier, and a structured summary shows what you should check.
+- **Coordinate files with unknown columns:** if CAMverse is unsure how to read a coordinate file, it asks once and
+  remembers your assignment for all files of the same kind.
+- **Allegro, Zuken and PADS data extended:** Gerber and drill data from Allegro, Zuken and PADS as well as the Allegro
+  placement report now open directly.
+- **Gerber layer types checked visibly:** CAMverse marks Gerber layers of uncertain type and proposes a type; the
+  project file remembers your choice and the layer stackup from the Gerber job file.
+- **DXF export with stroke width:** board outlines and routing paths keep the stroke width of their source in the DXF.
+- **Assembly view with cutouts and rotated designators:** cutouts and milled slots appear as openings in the board,
+  and designators follow the rotation of their component.
+- Further detail improvements.
+
+### Deutsch
+
+- **Bestückpläne je Prozess:** CAMverse ordnet jedes Bauteil einem Bestückprozess wie SMD, THT oder PressFit zu und
+  zeigt oder druckt je einen Plan; in der Bauteilliste lässt sich die Zuordnung korrigieren.
+- **Bohrliste für die Wareneingangskontrolle:** Für die Bauteile eines Bestückplans exportiert CAMverse jeden Pin mit
+  Bohrung samt Durchmesser und Toleranz nach Excel oder CSV – etwa zur Prüfung von Einpressbohrungen.
+- **Bestückungsvarianten und Teiledaten:** Koordinatendateien, die unbestückte Bauteile kennzeichnen, setzen gleich
+  die Bestückungsvariante, und zugeordnete Teiledaten des Kunden ergänzen Bauteilliste und Listen-Exporte.
+- **Koordinatendaten noch genauer zugeordnet:** Die Automatik ist weiter ausgebaut und arbeitet spürbar schneller, die
+  Zuordnung von Hand ist einfacher, und eine gegliederte Bilanz zeigt, was Sie prüfen sollten.
+- **Koordinatendateien mit unbekannten Spalten:** Ist CAMverse beim Einlesen einer Koordinatendatei unsicher, fragt es
+  einmal nach und merkt sich Ihre Zuordnung für alle Dateien dieser Art.
+- **Allegro-, Zuken- und PADS-Daten ausgebaut:** Gerber- und Bohrdaten aus Allegro, Zuken und PADS sowie der
+  Platzierungsreport von Allegro öffnen jetzt direkt.
+- **Gerber-Lagentypen sichtbar geprüft:** Gerber-Lagen mit unsicherem Typ markiert CAMverse und schlägt einen Typ vor;
+  die Projektdatei merkt sich Ihre Wahl und den Lagenaufbau aus der Gerber-Jobdatei.
+- **DXF-Export mit Strichbreite:** Platinenkontur und Fräswege behalten im DXF die Strichbreite der Quelle.
+- **Bestückungsansicht mit Ausschnitten und gedrehten Bezeichnern:** Ausschnitte und Fräsungen erscheinen als Öffnung
+  in der Platine, und Bezeichner folgen der Drehung ihres Bauteils.
+- Dazu weitere Detailverbesserungen.
+
 ## [4.0.0]
 
 ### English
@@ -267,6 +311,7 @@ Erste auf GitHub veröffentlichte Version. Highlights des aktuellen Funktionsumf
 
 Ältere Versionen wurden nicht auf GitHub geführt.
 
+[4.1.0]: https://github.com/LEBERT-Software-Engineering/EFA-CAMverse/compare/v4.0.0...v4.1.0
 [4.0.0]: https://github.com/LEBERT-Software-Engineering/EFA-CAMverse/compare/v3.7.2...v4.0.0
 [3.7.2]: https://github.com/LEBERT-Software-Engineering/EFA-CAMverse/compare/v3.7.0...v3.7.2
 [3.7.0]: https://github.com/LEBERT-Software-Engineering/EFA-CAMverse/compare/v3.6.2...v3.7.0

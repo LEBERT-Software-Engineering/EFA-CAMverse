@@ -19,7 +19,7 @@
 
 <p align="center"><b>9</b> formats, native &nbsp;·&nbsp; <b>1</b> tool, on-premise &nbsp;·&nbsp; <b>100 %</b> local &amp; secure</p>
 
-> **New in 4.0:** import and export notes for all nine formats, considerably less memory, an even more complete GenCAD export for EFA SmartSuite and DXF export with your layer selection → [read more](CHANGELOG.md)
+> **New in 4.1:** assembly plans by process, a drill list for incoming inspection, assembly variants and customer part data, and Gerber data from Allegro, Zuken and PADS → [read more](CHANGELOG.md)
 >
 > **Series “EFA CAMverse compact”** – six features, short and practical, with video (in German) → [see the series](#praxis)
 

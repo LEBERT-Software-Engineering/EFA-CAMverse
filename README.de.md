@@ -19,7 +19,7 @@
 
 <p align="center"><b>9</b> Formate nativ &nbsp;·&nbsp; <b>1</b> Werkzeug, On-Premise &nbsp;·&nbsp; <b>100 %</b> lokal &amp; sicher</p>
 
-> **Neu in 4.0:** Import- und Export-Hinweise für alle neun Formate, deutlich weniger Arbeitsspeicher, ein noch vollständigerer GenCAD-Export für EFA SmartSuite und der DXF-Export mit Ihrer Lagenauswahl → [mehr dazu](CHANGELOG.md)
+> **Neu in 4.1:** Bestückpläne je Prozess, eine Bohrliste für die Wareneingangskontrolle, Bestückungsvarianten und Teiledaten des Kunden sowie Gerber-Daten aus Allegro, Zuken und PADS → [mehr dazu](CHANGELOG.md)
 >
 > **Serie „EFA CAMverse kompakt“** – sechs Funktionen, kurz und praxisnah mit Video → [zur Serie](#praxis)
 
